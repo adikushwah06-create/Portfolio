@@ -1,65 +1,99 @@
-import Image from "next/image";
+
+import Header from "./components/common/Header";
+import Footer from "./components/common/Footer";
+
 
 export default function Home() {
-  return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+  return ( 
+
+   
+      
+    <div className=" flex flex-col  scroll-smooth">
+       <Header/> 
+       <br/>
+       <br/>
+
+       <main className=" flex flex-col items-center px-10 gap-20 py-20">
+        
+        
+        <section id="projects" className="w-full max-w-4xl pt-10">
+          <h2 className="text-5xl font-bold mb-6 text-amber-100">Projects</h2>
+          <div className="bg-blue-950/40 p-6 rounded-2xl border border-blue-900/50">
+            <a  className="font-extrabold text-xl  text-blue-50"> 1. Flappy Bird Game Clone </a>
+            <p className="text-xl text-blue-50">
+
+
+               <br/> 
+Tech Stack: HTML5, CSS3, JavaScript
+
+              <br/>
+              <br/>
+              Git repository:
+              <a href=" https://github.com/adikushwah06-create/Flappy-Bird.git" className="   text-blue-400    hover:text-purple-600" > https://github.com/adikushwah06-create/Flappy-Bird.git </a>
+
+               <br/> <br/>
+Description:
+A fully interactive, browser-based 2D game clone featuring dynamic collision detection, real-time physics simulation (gravity and velocity modeling), and state-driven score tracking. Built using clean event listeners to handle responsive player inputs.<br/>
+
+    <br/>
+    <br/>
+            </p>
+
+            <a className="font-extrabold text-xl  text-blue-50"> 2. The Excuse Generator (Hackathon Project) </a>
+            <p className="text-xl text-blue-50"> 
+
+           <br/>
+           Tech Stack: HTML5, CSS3, JavaScript
+ <br/>
+ <br/>
+     Git repository:
+     <a href="https://github.com/ak5617-prog/Excusecraft.git" className="  text-blue-400    hover:text-purple-600" > https://github.com/ak5617-prog/Excusecraft.git </a>
+     
+    <br/>
+    <br/>
+    Description:
+    Built during a hackathon, this app helps you find the perfect excuse for any situation. You just pick a main category, and the app instantly filters down a list of options to match exactly what you need.
+
+
+
+
+
+
+            </p>
+          </div>
+        </section>
+
+        
+        <section id="skills" className="w-full max-w-4xl pt-10">
+          <h2 className="text-5xl font-bold mb-6 text-amber-100">Skills</h2>
+          <div className="bg-blue-950/40 backdrop-blur-md p-6 rounded-2xl border  border-blue-900/50 shadow-2xl ">
+
+            <a  className="font-extrabold text-xl  text-blue-50">Frontend Development:  </a>
+            <br/>
+            <br/>
+            <p className="text-xl text-blue-50"> HTML5, CSS3, JavaScript, Next.js, Tailwind CSS </p>
+
+              <br/>
+              <br/>
+      <a  className="font-extrabold text-xl  text-blue-50"> Programming Languages:  </a>
+    <br/>
+    <br/>
+    <p className="text-xl text-blue-50"> C++,C </p>
+<br/>
+<br/>
+    <a  className="font-extrabold text-xl  text-blue-50"> Developer Tools & Workflow:</a> 
+    <br/>
+    <br/>
+       <p className="text-xl text-blue-50">Git, GitHub, Vercel (for deployments) </p>
+ </div>
+        </section>
       </main>
-    </div>
+
+      <Footer/>
+       
+        </div>
+
+       
+      
   );
 }
